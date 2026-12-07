@@ -1,3 +1,4 @@
+<p align="center"><img src="logo.webp" alt="Athar Hive" width="180"></p>
 # Athar Hive
 
 **ATHARHIVE LLC — Washington**
